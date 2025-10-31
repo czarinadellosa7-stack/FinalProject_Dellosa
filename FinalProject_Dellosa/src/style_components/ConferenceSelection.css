@@ -1,0 +1,207 @@
+/* 🎯 Overall Wrapper */
+.conf-selection-wrap {
+  width: 100%;
+  margin: 1.5rem 0;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+/* 🏢 Section Container */
+.conf-venue-section {
+  background: linear-gradient(180deg, #ffffff, #f6fbff);
+  border-radius: 16px;
+  padding: 1.8rem;
+  box-shadow: 0 8px 24px rgba(13, 71, 161, 0.08);
+  border: 1px solid rgba(13, 71, 161, 0.05);
+}
+
+/* 🧭 Header */
+.conf-header {
+  text-align: center;
+  margin-bottom: 1.2rem;
+}
+
+.conf-title {
+  margin: 0;
+  color: #0d3b66;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.conf-sub {
+  color: #4f86c6;
+  font-size: 0.95rem;
+  margin-top: 0.3rem;
+}
+
+/* 🧩 Grid Layout */
+.conf-room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* 🪟 Room Card */
+.conf-room-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(13, 71, 161, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 18px rgba(13, 71, 161, 0.06);
+}
+
+.conf-room-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(13, 71, 161, 0.12);
+}
+
+/* 🖼️ Image Section */
+.conf-room-media {
+  width: 100%;
+  height: 160px;
+  background: #eaf6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.conf-room-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 📄 Card Body */
+.conf-room-body {
+  padding: 1rem 1.2rem 1.3rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  text-align: center;
+}
+
+.conf-room-title {
+  margin: 0;
+  color: #0d3b66;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.conf-price {
+  color: #1e88e5;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* ⚙️ Centered Capacity + Quantity Controls */
+.conf-center-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.8rem 0;
+}
+
+.conf-capacity {
+  color: #1565c0;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* ➕➖ Quantity Controls */
+.conf-qty-controls {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.qty-btn {
+  background: linear-gradient(180deg, #e3f2fd, #bbdefb);
+  border: 1px solid #64b5f6;
+  color: #0d47a1;
+  font-weight: 700;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.qty-btn:hover {
+  background: linear-gradient(180deg, #bbdefb, #90caf9);
+}
+
+.qty-btn:active {
+  transform: translateY(1px);
+}
+
+.qty-display {
+  min-width: 38px;
+  text-align: center;
+  font-weight: 700;
+  color: #0d3b66;
+  font-size: 1rem;
+}
+
+/* 💰 Item Total */
+.conf-item-total {
+  color: #274c77;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 0.4rem;
+}
+
+/* 🧾 Footer (Total Cost) */
+.conf-footer {
+  margin-top: 1.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(13, 71, 161, 0.12);
+}
+
+.conf-total-label {
+  color: #4f86c6;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.conf-total-value {
+  color: #0d3b66;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+/* 📱 Responsive Layout */
+@media (max-width: 1100px) {
+  .conf-room-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .conf-room-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conf-room-media {
+    height: 180px;
+  }
+
+  .conf-room-body {
+    padding: 1rem;
+  }
+}

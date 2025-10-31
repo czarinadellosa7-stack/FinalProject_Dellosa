@@ -1,0 +1,131 @@
+/* StartingPage - Modern Light Blue Theme */
+
+.sp-landing-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3.5rem 1rem;
+}
+
+.sp-landing-container {
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Card / panel */
+.sp-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(255,255,255,0.995));
+  border-radius: 14px;
+  padding: 2.2rem;
+  box-shadow: 0 12px 30px rgba(13,71,161,0.06);
+}
+
+/* Left (headline + CTA) */
+.sp-left {
+  text-align: left;
+  padding-right: 1rem;
+}
+
+.sp-title {
+  font-size: 2.1rem;
+  margin: 0 0 0.4rem 0;
+  color: #0d3b66; /* deep navy accent */
+}
+
+.sp-subtitle {
+  color: #4f86c6;
+  margin-bottom: 1rem;
+}
+
+/* CTA */
+.sp-cta {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  background: linear-gradient(90deg, #42a5f5, #64b5f6);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(66,165,245,0.18);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.sp-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(13,71,161,0.12);
+}
+
+/* Right (description) */
+.sp-right {
+  color: #274c77;
+  line-height: 1.6;
+  font-size: 0.98rem;
+}
+
+/* Responsive: stack columns on narrow screens */
+@media (max-width: 820px) {
+  .sp-card {
+    grid-template-columns: 1fr;
+    padding: 1.6rem;
+  }
+  .sp-left {
+    text-align: center;
+  }
+  .sp-right {
+    margin-top: 0.8rem;
+  }
+}
+/* Bordered container for right-section paragraphs */
+.bordered-content {
+  border: 2px solid #90caf9; /* soft light-blue border */
+  border-radius: 14px;
+  padding: 1.6rem;
+  background-color: rgba(227, 242, 253, 0.65); /* very light blue background */
+  box-shadow: 0 6px 20px rgba(13, 71, 161, 0.08);
+  line-height: 1.6;
+  color: #274c77;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Add a subtle hover effect */
+.bordered-content:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 26px rgba(13, 71, 161, 0.12);
+}
+
+/* Optional: add space between paragraphs inside the box */
+.bordered-content p + p {
+  margin-top: 0.8rem;
+}
+/* Base Get Started Button */
+.get-started {
+  display: inline-block;
+  padding: 0.9rem 1.8rem;
+  background: linear-gradient(90deg, #42a5f5, #64b5f6); /* blue gradient */
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(66, 165, 245, 0.18);
+  transition: all 0.25s ease-in-out;
+}
+
+/* Hover Effect */
+.get-started:hover {
+  background: linear-gradient(90deg, #1e88e5, #42a5f5); /* slightly deeper blue */
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 10px 26px rgba(13, 71, 161, 0.2);
+}
+
+/* Optional: active/click effect for button press */
+.get-started:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(13, 71, 161, 0.15);
+}

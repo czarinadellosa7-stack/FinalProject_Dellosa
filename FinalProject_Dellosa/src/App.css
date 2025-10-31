@@ -1,0 +1,107 @@
+/* === Root Wrapper === */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background: linear-gradient(to bottom, #e3f2fd, #bbdefb); /* Light blue gradient */
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* === Navbar Styling (Modern Sky Blue Header) === */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  background: linear-gradient(to right, #90caf9, #42a5f5); /* Modern light blue gradient */
+  color: white;
+  padding: 1.2rem 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-bottom: 2px solid #64b5f6;
+}
+
+/* Navbar Inner Layout */
+.navbar-container {
+  max-width: 1800px;
+  margin: 0%;
+  padding: 0 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Navbar Title */
+.navbar-title {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Nav Links + Button Layout */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Navigation Links */
+.navbar-links a {
+  text-decoration: none;
+  color: #e3f2fd;
+  font-weight: 600;
+  margin: 0 0.5rem;
+  font-size: 1rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: #0d47a1;
+  transform: scale(1.1);
+}
+
+/* "Show Details" Button */
+.show-details-button {
+  padding: 10px 20px;
+  background-color: #bbdefb;
+  color: #0d47a1;
+  font-weight: bold;
+  border: 2px solid #64b5f6;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.show-details-button:hover {
+  background-color: #0d47a1;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(13, 71, 161, 0.3);
+}
+
+/* === Section Layout === */
+section {
+  width: 93%;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: rgb(94, 217, 241);
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Smooth transitions for entering pages */
+section,
+header,
+button {
+  transition: all 0.3s ease;
+}

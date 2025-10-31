@@ -1,0 +1,133 @@
+/* Meal Selection - Light Blue Modern Theme */
+
+.meal-container {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(180deg, #e3f2fd, #bbdefb);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+  box-sizing: border-box;
+}
+
+.meal-title {
+  color: #0d47a1;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.8rem;
+  text-align: center;
+}
+
+/* Number of People */
+.people-select {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem 1.4rem;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.15);
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.people-select label {
+  font-weight: 600;
+  color: #1565c0;
+}
+
+.people-select input {
+  width: 80px;
+  padding: 0.4rem;
+  border: 2px solid #64b5f6;
+  border-radius: 8px;
+  text-align: center;
+  outline: none;
+  font-weight: 600;
+  color: #0d47a1;
+  background: #e3f2fd;
+}
+
+/* Meal Options Grid */
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 900px;
+  margin-top: 1.5rem;
+}
+
+/* Meal Card */
+.meal-card {
+  background: #ffffff;
+  border: 2px solid #bbdefb;
+  border-radius: 16px;
+  padding: 1.2rem;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(100, 181, 246, 0.15);
+  transition: all 0.25s ease-in-out;
+  cursor: pointer;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(33, 150, 243, 0.25);
+  border-color: #64b5f6;
+}
+
+.meal-card.selected {
+  border: 3px solid #2196f3;
+  box-shadow: 0 8px 22px rgba(33, 150, 243, 0.25);
+  background: linear-gradient(180deg, #e3f2fd, #ffffff);
+}
+
+/* Meal Info */
+.meal-info h3 {
+  color: #0d47a1;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.meal-info p {
+  color: #1565c0;
+  font-weight: 600;
+}
+
+/* Checkbox */
+.checkbox-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0.6rem;
+}
+
+.checkbox-wrapper input {
+  display: none;
+}
+
+.checkmark {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: #e3f2fd;
+  border: 2px solid #64b5f6;
+  transition: all 0.25s ease-in-out;
+}
+
+.checkbox-wrapper input:checked + .checkmark {
+  background: #2196f3;
+  border-color: #0d47a1;
+}
+
+/* Total Cost */
+.total-cost {
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0d47a1;
+  background: #ffffff;
+  padding: 0.8rem 1.6rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(33, 150, 243, 0.15);
+}
